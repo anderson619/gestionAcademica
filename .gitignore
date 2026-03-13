@@ -1,0 +1,78 @@
+# Visual Studio cache/options directory
+.vs/
+
+# Visual Studio user-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# ReSharper
+.idea/
+*.DotSettings
+
+# Code Cracker
+bin/
+obj/
+
+# Visual Studio temp files
+*.tmp
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Application-specific
+# Do NOT commit Web.config with hardcoded credentials
+# Use Web.config.example as template and configure via environment variables
+Web.config
+App.config
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+*.binlog
+
+# Rider
+.idea/
+*.sln.iml
+
+# Database files
+*.mdf
+*.ldf
+*.sqlite
+*.db

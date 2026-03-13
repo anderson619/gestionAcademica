@@ -1,0 +1,63 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Main.Master.cs" Inherits="Presentation.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE-edge"/> 
+<meta name="viewport" content="width=device-width , initial-scale=1.0"/> 
+    <title>Gestion Academica</title>
+    <link href="resources/css/bootstrap.min.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header style="background-color:#364552;  padding: 1rem; "  >
+            <h1 style="text-align:center; color:white">Academy University</h1>
+        </header>
+
+        <nav class="navbar navbar-expand-lg bg-body-tertiary"> <%--barra de navegacion--%>
+            <div class="container-fluid">
+                <%-- Menu --%>
+
+                <asp:ImageButton ID="ImageButton1" runat="server"  onclick="IMG_click" src="resources/img/iconos/conocimiento.png" style="height: 54px; width: 61px"  />
+                
+       
+                <a href="WFUser.aspx">Usuario</a>
+                <a href="WFAlumn.aspx">Alumno</a>
+                <a href="WFSubject.aspx">Asignatura</a>
+                <a href="WFAlumnGroup.aspx">AlumnoGrupo</a>
+                <a href="WFTG.aspx">ProfesorGrupo</a>
+                <a href="WFPerson.aspx">Persona</a>
+                <a href="WFGroup.aspx">Grupo</a>
+                <a href="WFTeacher.aspx">Profesor</a>
+                <a href="WTDepartment.aspx">Departamento</a>
+                <a href="Logout.aspx">Cerrar sesión</a>
+
+            </div>
+        </nav>
+
+        <section>
+            <%--informacion principal--%>
+            <div>
+
+            </div>
+            <div>
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                </asp:ContentPlaceHolder>
+            </div>
+
+        </section>
+
+        <footer>
+           <%-- pie de pagina --%>
+            <p>Proyecto Gestion Academica 2026</p>
+        </footer>
+
+        <script src="resources/js/bootstrap.bundle.min.js"></script>
+        <script src="resources/js/bootstrap.min.js"></script>
+    </form>
+</body>
+</html>
