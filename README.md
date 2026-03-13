@@ -134,8 +134,6 @@ Edita `Presentation/Web.config` con tus credenciales MySQL:
 </connectionStrings>
 ```
 
-**⚠️ IMPORTANTE**: Nunca hagas commit de credenciales reales. Usa `Web.config.example` como referencia.
-
 ### 3. Abrir el Proyecto en Visual Studio
 
 1. Abre Visual Studio
